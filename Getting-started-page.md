@@ -1,0 +1,1 @@
+pretty similar to the home page.
